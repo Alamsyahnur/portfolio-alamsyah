@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alamsyah Nur Ramadhan | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR PIL -->
+<nav class="nav">
+  <a href="#home" class="nav-link active">Home</a>
+  <a href="#about" class="nav-link">About</a>
+  <a href="#portfolio" class="nav-link">Portfolio</a>
+  <a href="#contact" class="nav-link">Contact</a>
+</nav>
+
+<!-- PEMBUKA: cerita bergerak mengikuti scroll -->
+<section id="home" class="story">
+  <div class="stage">
+    <svg class="scene" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f2a22"/><stop offset="1" stop-color="#4a3a2e"/></linearGradient>
+        <linearGradient id="day" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6e7c4"/><stop offset="1" stop-color="#dcefe3"/></linearGradient>
+      </defs>
+      <rect width="1600" height="900" fill="url(#sky)"/>
+      <rect id="dayLayer" width="1600" height="900" fill="url(#day)" opacity="0"/>
+      <g id="stars"><circle cx="150" cy="80" r="2" fill="#fff"/><circle cx="420" cy="140" r="1.5" fill="#fff"/><circle cx="700" cy="60" r="2" fill="#fff"/><circle cx="980" cy="120" r="1.5" fill="#fff"/><circle cx="1300" cy="70" r="2" fill="#fff"/><circle cx="1500" cy="160" r="1.5" fill="#fff"/><circle cx="260" cy="220" r="1.5" fill="#fff"/><circle cx="1120" cy="230" r="2" fill="#fff"/></g>
+      <circle id="sun" cx="1250" cy="360" r="70" fill="#f2b84b"/>
+      <g id="clouds"><g class="cloud" data-s="0.6" transform="translate(300 150)"><ellipse rx="70" ry="22" fill="#fff" opacity=".85"/><ellipse cx="-30" cy="-14" rx="40" ry="20" fill="#fff" opacity=".85"/><ellipse cx="25" cy="-18" rx="35" ry="18" fill="#fff" opacity=".85"/></g><g class="cloud" data-s="0.9" transform="translate(900 110)"><ellipse rx="70" ry="22" fill="#fff" opacity=".85"/><ellipse cx="-30" cy="-14" rx="40" ry="20" fill="#fff" opacity=".85"/><ellipse cx="25" cy="-18" rx="35" ry="18" fill="#fff" opacity=".85"/></g><g class="cloud" data-s="0.5" transform="translate(1350 200)"><ellipse rx="70" ry="22" fill="#fff" opacity=".85"/><ellipse cx="-30" cy="-14" rx="40" ry="20" fill="#fff" opacity=".85"/><ellipse cx="25" cy="-18" rx="35" ry="18" fill="#fff" opacity=".85"/></g></g>
+      <g id="birds"><path class="bird" d="M0 0q8-9 16 0q8-9 16 0" stroke="#33473d" stroke-width="2.5" fill="none" data-y="180" data-d="0"/><path class="bird" d="M0 0q8-9 16 0q8-9 16 0" stroke="#33473d" stroke-width="2.5" fill="none" data-y="215" data-d="60"/><path class="bird" d="M0 0q8-9 16 0q8-9 16 0" stroke="#33473d" stroke-width="2.5" fill="none" data-y="160" data-d="110"/></g>
+      <g id="world">
+        <!-- area tambang bertingkat -->
+        <polygon points="0,690 0,500 140,500 180,550 320,550 360,610 500,610 600,690" fill="#8a5a3a"/>
+        <polygon points="0,690 0,580 200,580 240,630 420,630 470,690" fill="#a06b45"/>
+        <!-- lahan reklamasi dan desa -->
+        <path d="M600 690 Q800 650 1000 680 T1600 670 V690Z" fill="#3e7a55"/>
+        <rect y="690" width="1600" height="210" fill="#2f4a35"/>
+        <rect y="690" width="1600" height="16" fill="#4a3a2e"/>
+        <g id="village">
+<g class="v" data-x="700"><rect x="697" y="655" width="6" height="35" fill="#5a3b25"/><circle cx="700" cy="648" r="18" fill="#4fb173"/></g>
+<g class="v" data-x="790"><rect x="787" y="655" width="6" height="35" fill="#5a3b25"/><circle cx="790" cy="648" r="18" fill="#4fb173"/></g>
+<g class="v" data-x="880"><rect x="877" y="655" width="6" height="35" fill="#5a3b25"/><circle cx="880" cy="648" r="18" fill="#4fb173"/></g>
+<g class="v" data-x="960"><rect x="957" y="655" width="6" height="35" fill="#5a3b25"/><circle cx="960" cy="648" r="18" fill="#4fb173"/></g>
+<g class="v" data-x="1080"><rect x="1080" y="630" width="90" height="60" fill="#f6e7c4"/><polygon points="1070,632 1125,590 1180,632" fill="#c0563b"/><rect x="1115" y="655" width="20" height="35" fill="#1d4a37"/></g>
+<g class="v" data-x="1230"><rect x="1230" y="630" width="90" height="60" fill="#e9d3a5"/><polygon points="1220,632 1275,590 1330,632" fill="#c0563b"/><rect x="1265" y="655" width="20" height="35" fill="#1d4a37"/></g>
+<g class="v" data-x="1460"><rect x="1460" y="630" width="90" height="60" fill="#f6e7c4"/><polygon points="1450,632 1505,590 1560,632" fill="#c0563b"/><rect x="1495" y="655" width="20" height="35" fill="#1d4a37"/></g>
+<g class="v" data-x="1340"><rect x="1330" y="610" width="110" height="80" fill="#fff"/><rect x="1345" y="630" width="20" height="18" fill="#9ccfe0"/><rect x="1405" y="630" width="20" height="18" fill="#9ccfe0"/><rect x="1375" y="655" width="20" height="35" fill="#1f8a5b"/><line x1="1385" y1="610" x2="1385" y2="560" stroke="#333" stroke-width="3"/><rect x="1385" y="560" width="26" height="9" fill="#d33"/><rect x="1385" y="569" width="26" height="9" fill="#fff"/></g>
+        </g>
+        <g id="lamps"><g class="lamp" data-x="260"><line x1="260" y1="690" x2="260" y2="600" stroke="#2b2b2b" stroke-width="4"/><circle cx="260" cy="598" r="7" fill="#999"/><circle class="glow" cx="260" cy="598" r="46" fill="#f2b84b" opacity="0"/></g><g class="lamp" data-x="480"><line x1="480" y1="690" x2="480" y2="600" stroke="#2b2b2b" stroke-width="4"/><circle cx="480" cy="598" r="7" fill="#999"/><circle class="glow" cx="480" cy="598" r="46" fill="#f2b84b" opacity="0"/></g><g class="lamp" data-x="700"><line x1="700" y1="690" x2="700" y2="600" stroke="#2b2b2b" stroke-width="4"/><circle cx="700" cy="598" r="7" fill="#999"/><circle class="glow" cx="700" cy="598" r="46" fill="#f2b84b" opacity="0"/></g><g class="lamp" data-x="920"><line x1="920" y1="690" x2="920" y2="600" stroke="#2b2b2b" stroke-width="4"/><circle cx="920" cy="598" r="7" fill="#999"/><circle class="glow" cx="920" cy="598" r="46" fill="#f2b84b" opacity="0"/></g><g class="lamp" data-x="1140"><line x1="1140" y1="690" x2="1140" y2="600" stroke="#2b2b2b" stroke-width="4"/><circle cx="1140" cy="598" r="7" fill="#999"/><circle class="glow" cx="1140" cy="598" r="46" fill="#f2b84b" opacity="0"/></g><g class="lamp" data-x="1360"><line x1="1360" y1="690" x2="1360" y2="600" stroke="#2b2b2b" stroke-width="4"/><circle cx="1360" cy="598" r="7" fill="#999"/><circle class="glow" cx="1360" cy="598" r="46" fill="#f2b84b" opacity="0"/></g></g>
+        <g id="dusts"><circle class="dust" r="8" fill="#c9b79c" opacity="0"/><circle class="dust" r="8" fill="#c9b79c" opacity="0"/><circle class="dust" r="8" fill="#c9b79c" opacity="0"/><circle class="dust" r="8" fill="#c9b79c" opacity="0"/><circle class="dust" r="8" fill="#c9b79c" opacity="0"/><circle class="dust" r="8" fill="#c9b79c" opacity="0"/><circle class="dust" r="8" fill="#c9b79c" opacity="0"/></g>
+        <!-- truk tambang -->
+        <g id="truck">
+          <path d="M-75,-70 Q-40,-98 25,-70Z" fill="#6b4226"/>
+          <polygon points="-85,-72 45,-72 58,-30 -85,-30" fill="#e0a02a"/>
+          <rect x="-92" y="-34" width="185" height="12" fill="#2b2b2b"/>
+          <rect x="52" y="-80" width="42" height="46" fill="#f2b84b"/>
+          <rect x="60" y="-74" width="26" height="16" fill="#cfe8f2"/>
+          <g transform="translate(-52 -22)"><g class="wheel"><circle r="22" fill="#1e1e1e"/><circle r="9" fill="#999"/><rect x="-2" y="-19" width="4" height="38" fill="#555"/></g></g>
+          <g transform="translate(58 -22)"><g class="wheel"><circle r="22" fill="#1e1e1e"/><circle r="9" fill="#999"/><rect x="-2" y="-19" width="4" height="38" fill="#555"/></g></g>
+        </g>
+      </g>
+    </svg>
+    <canvas id="leafCanvas"></canvas>
+    <div class="story-text">
+      <div class="st final" data-in=".9" data-out="9">
+        <span>CSR &amp; IT Enthusiast</span>
+        <h1>Alamsyah Nur Ramadhan</h1>
+        <a href="#about" class="btn">Kenali Saya</a>
+      </div>
+    </div>
+    <div class="scroll-cue" id="cue">Scroll ↓</div>
+  </div>
+</section>
+
+<main class="dark topo">
+  <!-- ABOUT / HERO -->
+  <section id="about" class="hero">
+    <h2 class="big-title">About Me</h2>
+    <div class="hero-grid">
+      <div class="hero-left">
+        <h1><span class="hi">Hi, I'm</span><br>Alamsyah Nur Ramadhan</h1>
+        <a href="assets/cv.pdf" class="btn" target="_blank">Lihat CV</a>
+      </div>
+      <div class="hero-photo">
+        <!-- Foto profil: assets/profile.jpg -->
+        <img src="assets/profile.jpg" alt="Foto Alamsyah Nur Ramadhan" onerror="this.parentElement.classList.add('empty')">
+        <span class="initials">AR</span>
+      </div>
+      <div class="hero-right">
+        <p>Mahasiswa Teknologi Informasi di Universitas Amikom Purwokerto dengan fokus Corporate Social Responsibility berbasis teknologi. Saya menggabungkan pengalaman program sosial, pengembangan aplikasi, dan konten digital untuk membuat program CSR yang tepat sasaran dan terukur.</p>
+        <a href="#impact" class="btn">Lihat Kontribusi CSR</a>
+      </div>
+    </div>
+
+    <div class="impact">
+      <div><strong data-count="3">0</strong><span>organisasi</span></div>
+      <div><strong data-count="3">0</strong><span>kepanitiaan acara</span></div>
+      <div><strong data-count="5">0</strong><span>pengalaman kerja &amp; magang</span></div>
+    </div>
+
+    <ul class="skills">
+      <li>Canva</li><li>Figma</li><li>Adobe Illustrator</li><li>CorelDRAW</li>
+      <li>CapCut</li><li>Blender</li><li>Unity</li><li>Microsoft Excel</li>
+    </ul>
+  </section>
+
+  <!-- PILAR CSR -->
+  <section id="impact" class="pillars-wrap">
+    <h2 class="big-title">Kontribusi CSR</h2>
+    <p class="lead">CSR yang didukung teknologi: program sosial, solusi digital, dan kemitraan.</p>
+    <div class="pillars">
+      <article class="pillar">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 34c6-2 10-8 16-8s10 6 16 8M24 26V8m0 0c-6 0-10 4-10 9 5 0 10-3 10-9zm0 0c6 0 10 4 10 9-5 0-10-3-10-9z"/></svg>
+        <h3>Program Sosial</h3>
+        <p>Turun langsung menjalankan program untuk masyarakat.</p>
+        <ul>
+          <li><b>Gerakan Memutus Rantai Jawa Tengah</b><span>Pengabdian masyarakat dan program kemanusiaan, 2025 – 2026</span></li>
+          <li><b>Relawan Acara</b><span>Certificate of Appreciation sebagai event volunteer</span></li>
+        </ul>
+      </article>
+      <article class="pillar">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 12h28v20H10zM5 37h38M20 20l-4 4 4 4M28 20l4 4-4 4"/></svg>
+        <h3>Teknologi untuk Masyarakat</h3>
+        <p>Membangun solusi digital yang langsung dipakai publik.</p>
+        <ul>
+          <li><b>City Light App</b><span>Aplikasi mobile &amp; web untuk melaporkan lampu jalan mati, demi keamanan publik</span></li>
+          <li><b>Konten Digital Inconective</b><span>Desain dan video untuk menyebarkan informasi ke komunitas anak muda</span></li>
+          <li><b>Game &amp; Animasi Kampus</b><span>Pengembangan game dan animasi 3D, dipresentasikan di seminar</span></li>
+        </ul>
+      </article>
+      <article class="pillar">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 24l8-8 8 6 6-4 14 8-12 10-8-6M14 16l10 10m-4 4 4 4m6-10 6 6"/></svg>
+        <h3>Kemitraan &amp; Pendanaan</h3>
+        <p>Membangun kerja sama agar program bisa berjalan dan berkelanjutan.</p>
+        <ul>
+          <li><b>Leasing Officer Dies Natalis BEM</b><span>Mencari sponsor dan mitra, mengelola pendanaan</span></li>
+          <li><b>BEM Bidang Keuangan</b><span>Mengelola keuangan acara, koordinasi sponsor dan vendor</span></li>
+          <li><b>Campus Ambassador MySkill</b><span>Membangun jaringan antarmahasiswa, 2026</span></li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- GMR -->
+  <section id="gmr" class="gmr-wrap">
+    <h2 class="big-title">Gerakan Memutus Rantai</h2>
+    <p class="lead">Gerakan relawan anak muda yang bergerak memutus rantai kemiskinan. Saya bertugas sebagai <b>Community Officer GMR Jawa Tengah</b>, periode 2025/2026.</p>
+    <div class="gmr-grid">
+      <figure><img src="assets/gmr-1.jpg" alt="Community Officer GMR Jateng"><figcaption>Community Officer GMR Jateng, Regional Jawa Tengah 2025/2026</figcaption></figure>
+      <figure><img src="assets/gmr-2.jpg" alt="Kegiatan relawan di Gresik"><figcaption>Bergerak bersama relawan di Gresik, Februari 2025</figcaption></figure>
+      <figure><img src="assets/gmr-3.jpg" alt="25 relawan GMR"><figcaption>25 anak muda menjadi relawan dari Surabaya, Sidoarjo, Lamongan, dan Gresik</figcaption></figure>
+      <figure><img src="assets/gmr-4.jpg" alt="Tim GMR Jawa Tengah"><figcaption>Tim GMR Regional Jawa Tengah</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section class="timeline-wrap">
+    <div class="timeline-col">
+      <h3>Education</h3>
+      <ol class="timeline">
+        <li><span class="dot">1</span><div><small>2023 – Sekarang</small><h4>Universitas Amikom Purwokerto</h4><p>Teknologi Informasi</p></div></li>
+      </ol>
+      <h3 class="sub">Organisasi</h3>
+      <ol class="timeline">
+        <li><span class="dot">1</span><div><small>Mei – Agustus 2026</small><h4>Campus Ambassador MySkill Batch 2</h4><p>Memperluas jaringan dan mengajak mahasiswa terus belajar.</p></div></li>
+        <li><span class="dot">2</span><div><small>Juni 2025 – Januari 2026</small><h4>Gerakan Memutus Rantai Jawa Tengah</h4><p>Kegiatan sosial, pengabdian masyarakat, dan program kemanusiaan.</p></div></li>
+        <li><span class="dot">3</span><div><small>2024 – 2025</small><h4>BEM Universitas Amikom Purwokerto</h4><p>Bidang Keuangan: mengelola keuangan acara dan koordinasi sponsor.</p></div></li>
+        <li><span class="dot">4</span><div><small>2024 – 2025</small><h4>Crew Ospek Universitas Amikom Purwokerto</h4><p>Mengarahkan peserta baru dan mengatur check-in acara.</p></div></li>
+      </ol>
+    </div>
+    <div class="timeline-col">
+      <h3>Experience</h3>
+      <ol class="timeline">
+        <li><span class="dot">1</span><div><small>3 bulan</small><h4>Content Creator – Inconective</h4><p>Konsep konten, desain visual, editing video, dan copywriting.</p></div></li>
+        <li><span class="dot">2</span><div><small>2023 – 2024</small><h4>Host TikTok Live – Batik Pringmas</h4><p>Membawakan siaran live dan menjaga engagement penonton.</p></div></li>
+        <li><span class="dot">3</span><div><small>2023 – 2024, 6 bulan</small><h4>Kasir – Laris Aquarium</h4><p>Melayani pelanggan, transaksi, dan pencatatan stok.</p></div></li>
+        <li><span class="dot">4</span><div><small>2023</small><h4>Marketing – BNI Cabang Purwokerto</h4><p>Promosi dan edukasi produk kartu kredit kepada calon nasabah.</p></div></li>
+        <li><span class="dot">5</span><div><small>2023, 2 bulan</small><h4>Admin Magang – Evolvea Flowers</h4><p>Mengedit foto produk bunga untuk media sosial dan katalog.</p></div></li>
+      </ol>
+    </div>
+  </section>
+</main>
+
+<!-- PORTFOLIO -->
+<section id="portfolio" class="light topo-light">
+  <h2 class="big-title">Portfolio</h2>
+
+  <div class="folders" id="folders">
+    <button class="folder" data-cat="projects"><span class="paper"></span><span class="front"><b>6</b>Projects</span></button>
+    <button class="folder" data-cat="certificates"><span class="paper"></span><span class="front"><b>6</b>Certificates</span></button>
+    <button class="folder" data-cat="committees"><span class="paper"></span><span class="front"><b>3</b>Kepanitiaan</span></button>
+    <button class="folder" data-cat="organizations"><span class="paper"></span><span class="front"><b>3</b>Organisasi</span></button>
+  </div>
+
+  <div class="gallery" id="gallery" hidden>
+    <div class="tabs" id="tabs">
+      <button data-cat="projects">Projects</button>
+      <button data-cat="certificates">Certificates</button>
+      <button data-cat="committees">Kepanitiaan</button>
+      <button data-cat="organizations">Organisasi</button>
+    </div>
+    <div class="carousel">
+      <button class="arrow" id="prev" aria-label="Sebelumnya">‹</button>
+      <div class="track" id="track"></div>
+      <button class="arrow" id="next" aria-label="Berikutnya">›</button>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="light contact">
+  <div class="contact-left">
+    <div class="box">
+      <h3 class="blue">Hubungi</h3>
+      <p>Ada yang ingin didiskusikan? Kirim pesan saja.</p>
+      <form id="mailForm">
+        <input id="mName" placeholder="Nama Anda" required>
+        <input id="mEmail" type="email" placeholder="Email Anda" required>
+        <textarea id="mMsg" placeholder="Pesan Anda" required></textarea>
+        <button class="btn full">Kirim Pesan</button>
+      </form>
+    </div>
+    <div class="box">
+      <h3>Find Me</h3>
+      <a class="social" href="https://www.linkedin.com/" target="_blank">LinkedIn – Alamsyah Nur Ramadhan</a>
+      <a class="social" href="https://www.instagram.com/_hy.alll" target="_blank">Instagram – @_hy.alll</a>
+      <a class="social" href="https://www.tiktok.com/@allyoucaneat_____" target="_blank">TikTok – @allyoucaneat_____</a>
+      <a class="social" href="mailto:alamsyah.nurramadhan1@gmail.com">alamsyah.nurramadhan1@gmail.com</a>
+    </div>
+  </div>
+
+  <div class="contact-right">
+    <div class="box">
+      <h3>Tulis Komentar</h3>
+      <form id="commentForm">
+        <input id="cName" placeholder="Masukkan nama kamu" required>
+        <textarea id="cText" placeholder="Tulis komentar kamu di sini" required></textarea>
+        <button class="btn full">Kirim Komentar</button>
+      </form>
+    </div>
+    <div class="box">
+      <h3>Komentar (<span id="cCount">0</span>)</h3>
+      <ul id="cList" class="comments"></ul>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Alamsyah Nur Ramadhan</footer>
+
+<!-- MODAL DETAIL -->
+<div class="modal" id="modal">
+  <div class="modal-box">
+    <button class="close" id="modalClose" aria-label="Tutup">×</button>
+    <div id="mMedia" class="m-media"></div>
+    <div id="mThumbs" class="thumbs"></div>
+    <h3 id="mTitle"></h3>
+    <p id="mDesc"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
